@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ulukmanapo — Официальная Фан-Страница</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">ULUK<span>MANAPO</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">О нём</a></li>
+                <li><a href="#music">Музыка</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#subscribe">Подписка</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-outline" id="loginBtn">Войти</button>
+                <button class="btn btn-primary" id="signupBtn">Регистрация</button>
+                <div class="user-profile hidden" id="userProfile">
+                    <span id="userGreeting"></span>
+                    <button class="btn btn-outline btn-sm" id="logoutBtn">Выйти</button>
+                </div>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle">ГОЛОС НОВОГО ПОКОЛЕНИЯ</p>
+            <h1 class="hero-title">ULUKMANAPO</h1>
+            <p class="hero-desc">Рэпер, музыкант и одна из самых ярких звёзд русскоязычной хип-хоп сцены из Кыргызстана</p>
+            <div class="hero-buttons">
+                <a href="#music" class="btn btn-primary btn-lg"><i class="fas fa-play"></i> Слушать</a>
+                <a href="#about" class="btn btn-outline btn-lg">Узнать больше</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="500">0</span><span class="stat-suffix">M+</span>
+                    <span class="stat-label">Всего прослушиваний</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Треков выпущено</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="2">0</span><span class="stat-suffix">M+</span>
+                    <span class="stat-label">Подписчиков</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"><div class="wheel"></div></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">КТО ОН</span>
+                <h2 class="section-title">Об Ulukmanapo</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-img-wrapper">
+                        <img src="https://img.youtube.com/vi/U4ghSI2SNwY/maxresdefault.jpg" alt="Ulukmanapo">
+                        <div class="about-img-border"></div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3>От Бишкека до мировой сцены</h3>
+                    <p>
+                        <strong>Ulukmanapo</strong> (настоящее имя Улукман Осмоналиев) — кыргызский рэпер и музыкант, 
+                        который ворвался на русскоязычную хип-хоп сцену и быстро стал одним из самых узнаваемых голосов. 
+                        Родился в Бишкеке, Кыргызстан, начал заниматься музыкой ещё в подростковом возрасте.
+                    </p>
+                    <p>
+                        Его уникальный стиль сочетает мелодичный рэп с глубокими, искренними текстами, затрагивающими 
+                        темы идентичности, любви, молодёжной культуры и центральноазиатского опыта. Ulukmanapo стал 
+                        широко известен после того, как его хиты набрали миллионы прослушиваний на Spotify, Apple Music и YouTube.
+                    </p>
+                    <p>
+                        Его ценят за умение объединять культуры — смешивая кыргызские корни с современным мировым звучанием, 
+                        он создаёт уникальную музыкальную идентичность, которая находит отклик у фанатов по всему СНГ и за его пределами.
+                    </p>
+                    <div class="about-facts">
+                        <div class="fact"><i class="fas fa-map-marker-alt"></i><span>Бишкек, Кыргызстан</span></div>
+                        <div class="fact"><i class="fas fa-music"></i><span>Хип-Хоп / Рэп</span></div>
+                        <div class="fact"><i class="fas fa-calendar"></i><span>Активен с 2018</span></div>
+                        <div class="fact"><i class="fas fa-trophy"></i><span>Множество платиновых хитов</span></div>
+                    </div>
+                    <div class="about-socials">
+                        <a href="https://instagram.com/ulukmanapo" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://youtube.com/@ulukmanapo" target="_blank" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="https://open.spotify.com/artist/4TXfhlFQfJgTdpMOjmzMi2" target="_blank" class="social-link"><i class="fab fa-spotify"></i></a>
+                        <a href="https://music.apple.com" target="_blank" class="social-link"><i class="fab fa-apple"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Music Section -->
+    <section class="section music" id="music">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">ДИСКОГРАФИЯ</span>
+                <h2 class="section-title">Популярные треки</h2>
+            </div>
+            <div class="music-grid">
+                <div class="track-card" data-aos="fade-up">
+                    <div class="track-cover">
+                        <img src="https://img.youtube.com/vi/V0qAq6ZLpic/maxresdefault.jpg" alt="Расстояние">
+                        <button class="play-btn" data-track="rasstoyanie"><i class="fas fa-play"></i></button>
+                    </div>
+                    <div class="track-info">
+                        <h4>Расстояние</h4>
+                        <p>feat. Bakr • 2022</p>
+                        <span class="track-streams"><i class="fas fa-chart-line"></i> 97M+ streams</span>
+                    </div>
+                </div>
+                <div class="track-card" data-aos="fade-up">
+                    <div class="track-cover">
+                        <img src="https://img.youtube.com/vi/mwnLxK7Ada8/maxresdefault.jpg" alt="Летали">
+                        <button class="play-btn" data-track="letali"><i class="fas fa-play"></i></button>
+                    </div>
+                    <div class="track-info">
+                        <h4>Летали</h4>
+                        <p>Single • 2021</p>
+                        <span class="track-streams"><i class="fas fa-chart-line"></i> 75M+ streams</span>
+                    </div>
+                </div>
+                <div class="track-card" data-aos="fade-up">
+                    <div class="track-cover">
+                        <img src="https://img.youtube.com/vi/CI1F2PPAkB4/maxresdefault.jpg" alt="Crocko Laco">
+                        <button class="play-btn" data-track="crocko-laco"><i class="fas fa-play"></i></button>
+                    </div>
+                    <div class="track-info">
+                        <h4>Crocko Laco</h4>
+                        <p>Single • 2019</p>
+                        <span class="track-streams"><i class="fas fa-chart-line"></i> 65M+ streams</span>
+                    </div>
+                </div>
+                <div class="track-card" data-aos="fade-up">
+                    <div class="track-cover">
+                        <img src="https://img.youtube.com/vi/jJq14Ptvmxk/maxresdefault.jpg" alt="Волчий Вой">
+                        <button class="play-btn" data-track="volchiy-voy"><i class="fas fa-play"></i></button>
+                    </div>
+                    <div class="track-info">
+                        <h4>Волчий Вой</h4>
+                        <p>Single • 2022</p>
+                        <span class="track-streams"><i class="fas fa-chart-line"></i> 30M+ streams</span>
+                    </div>
+                </div>
+                <div class="track-card" data-aos="fade-up">
+                    <div class="track-cover">
+                        <img src="https://img.youtube.com/vi/sG4004yENxA/maxresdefault.jpg" alt="Пролог">
+                        <button class="play-btn" data-track="prolog"><i class="fas fa-play"></i></button>
+                    </div>
+                    <div class="track-info">
+                        <h4>Пролог</h4>
+                        <p>Single • 2023</p>
+                        <span class="track-streams"><i class="fas fa-chart-line"></i> 20M+ streams</span>
+                    </div>
+                </div>
+                <div class="track-card" data-aos="fade-up">
+                    <div class="track-cover">
+                        <img src="https://img.youtube.com/vi/TE9YxIi54fE/maxresdefault.jpg" alt="В Реке Нарын">
+                        <button class="play-btn" data-track="v-reke-naryn"><i class="fas fa-play"></i></button>
+                    </div>
+                    <div class="track-info">
+                        <h4>В Реке Нарын</h4>
+                        <p>MADE IN 312 • 2025</p>
+                        <span class="track-streams"><i class="fas fa-chart-line"></i> 15M+ streams</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">ФОТО</span>
+                <h2 class="section-title">Галерея</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://img.youtube.com/vi/V0qAq6ZLpic/maxresdefault.jpg" alt="Ulukmanapo - Расстояние">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://img.youtube.com/vi/CI1F2PPAkB4/maxresdefault.jpg" alt="Ulukmanapo - Crocko Laco">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://img.youtube.com/vi/jJq14Ptvmxk/maxresdefault.jpg" alt="Ulukmanapo - Волчий Вой">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://img.youtube.com/vi/sWublQZFSoo/maxresdefault.jpg" alt="Ulukmanapo & Бегиш">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://img.youtube.com/vi/9vz6IpPO5wI/maxresdefault.jpg" alt="Ulukmanapo - No Sleep">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item large">
+                    <img src="https://img.youtube.com/vi/U4ghSI2SNwY/maxresdefault.jpg" alt="Ulukmanapo - Once Upon A Time">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscribe Section -->
+    <section class="section subscribe" id="subscribe">
+        <div class="container">
+            <div class="subscribe-wrapper">
+                <div class="subscribe-content">
+                    <span class="section-tag">ФАН-КЛУБ</span>
+                    <h2>Вступай в фан-клуб Ulukmanapo</h2>
+                    <p>Получай эксклюзивный контент, ранний доступ к новым релизам, предпродажу билетов на концерты и стань частью комьюнити.</p>
+                    <div class="plans">
+                        <div class="plan-card">
+                            <div class="plan-badge">Бесплатно</div>
+                            <h3>Базовый фан</h3>
+                            <div class="plan-price">$0<span>/мес</span></div>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Новости и обновления</li>
+                                <li><i class="fas fa-check"></i> Доступ к публичной галерее</li>
+                                <li><i class="fas fa-check"></i> Форум сообщества</li>
+                                <li class="disabled"><i class="fas fa-times"></i> Эксклюзивный контент</li>
+                                <li class="disabled"><i class="fas fa-times"></i> Ранний доступ к билетам</li>
+                            </ul>
+                            <button class="btn btn-outline btn-block subscribe-plan" data-plan="basic">Подписаться бесплатно</button>
+                        </div>
+                        <div class="plan-card featured">
+                            <div class="plan-badge">Популярный</div>
+                            <h3>Премиум фан</h3>
+                            <div class="plan-price">$4.99<span>/мес</span></div>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Всё из Базового</li>
+                                <li><i class="fas fa-check"></i> Эксклюзивные закулисья</li>
+                                <li><i class="fas fa-check"></i> Ранний доступ к билетам</li>
+                                <li><i class="fas fa-check"></i> Ежемесячные скидки на мерч</li>
+                                <li><i class="fas fa-check"></i> Приватный Discord канал</li>
+                            </ul>
+                            <button class="btn btn-primary btn-block subscribe-plan" data-plan="premium">Получить Премиум</button>
+                        </div>
+                        <div class="plan-card">
+                            <div class="plan-badge">VIP</div>
+                            <h3>Ультимейт фан</h3>
+                            <div class="plan-price">$14.99<span>/мес</span></div>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Всё из Премиума</li>
+                                <li><i class="fas fa-check"></i> Розыгрыш Meet & Greet</li>
+                                <li><i class="fas fa-check"></i> Подписанный мерч в подарок</li>
+                                <li><i class="fas fa-check"></i> Видеозвонки с артистом</li>
+                                <li><i class="fas fa-check"></i> Упоминание в проектах</li>
+                            </ul>
+                            <button class="btn btn-outline btn-block subscribe-plan" data-plan="ultimate">Стать Ультимейт</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>ULUK<span>MANAPO</span></h3>
+                    <p>Официальная фан-страница, посвящённая одному из самых талантливых артистов Центральной Азии.</p>
+                    <div class="footer-socials">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-spotify"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Навигация</h4>
+                    <a href="#about">О нём</a>
+                    <a href="#music">Музыка</a>
+                    <a href="#gallery">Галерея</a>
+                    <a href="#subscribe">Подписка</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Стриминг</h4>
+                    <a href="#">Spotify</a>
+                    <a href="#">Apple Music</a>
+                    <a href="#">YouTube Music</a>
+                    <a href="#">Yandex Music</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ulukmanapo Фан-Страница. Сделано с <i class="fas fa-heart"></i> фанатами.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auth Modal -->
+    <div class="modal-overlay" id="authModal">
+        <div class="modal">
+            <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+            <div class="modal-tabs">
+                <button class="modal-tab active" data-tab="login">Вход</button>
+                <button class="modal-tab" data-tab="signup">Регистрация</button>
+            </div>
+            <!-- Login Form -->
+            <form class="auth-form" id="loginForm">
+                <div class="form-group">
+                    <label>Электронная почта</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="loginEmail" placeholder="ваш@email.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Пароль</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="loginPassword" placeholder="Введите пароль" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Войти</button>
+                <p class="form-footer">Нет аккаунта? <a href="#" id="switchToSignup">Зарегистрируйтесь</a></p>
+            </form>
+            <!-- Signup Form -->
+            <form class="auth-form hidden" id="signupForm">
+                <div class="form-group">
+                    <label>Имя пользователя</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-user"></i>
+                        <input type="text" id="signupName" placeholder="Ваше имя" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Электронная почта</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="signupEmail" placeholder="ваш@email.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Пароль</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="signupPassword" placeholder="Придумайте пароль" required minlength="6">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Подтверждение пароля</label>
+                    <div class="input-wrapper">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="signupConfirm" placeholder="Повторите пароль" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Создать аккаунт</button>
+                <p class="form-footer">Уже есть аккаунт? <a href="#" id="switchToLogin">Войти</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Subscription Success Modal -->
+    <div class="modal-overlay" id="subModal">
+        <div class="modal modal-sm">
+            <button class="modal-close" id="subModalClose"><i class="fas fa-times"></i></button>
+            <div class="sub-success">
+                <i class="fas fa-check-circle"></i>
+                <h3 id="subTitle">Подписка оформлена!</h3>
+                <p id="subMessage">Добро пожаловать в фан-клуб!</p>
+                <button class="btn btn-primary" id="subDone">Отлично!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close"><i class="fas fa-times"></i></button>
+        <img src="" alt="Gallery Image" id="lightboxImg">
+        <button class="lightbox-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="lightbox-next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
